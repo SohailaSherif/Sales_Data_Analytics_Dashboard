@@ -1,0 +1,15 @@
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.AssemblyInfoInputs.cache
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.AssemblyInfo.cs
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.csproj.CoreCompileInputs.cache
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\bin\Debug\net10.0\Sales Data Analytics Dashboard.exe
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\bin\Debug\net10.0\Sales Data Analytics Dashboard.deps.json
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\bin\Debug\net10.0\Sales Data Analytics Dashboard.runtimeconfig.json
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\bin\Debug\net10.0\Sales Data Analytics Dashboard.dll
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\bin\Debug\net10.0\Sales Data Analytics Dashboard.pdb
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.dll
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\refint\Sales Data Analytics Dashboard.dll
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.pdb
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Data Analytics Dashboard.genruntimeconfig.cache
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\ref\Sales Data Analytics Dashboard.dll
+D:\repos\Sales Data Analytics Dashboard\Sales Data Analytics Dashboard\obj\Debug\net10.0\Sales Da.E7BC246B.Up2Date

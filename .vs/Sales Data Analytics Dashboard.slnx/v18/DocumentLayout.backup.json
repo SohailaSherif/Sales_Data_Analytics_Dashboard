@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\repos\\Sales Data Analytics Dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|d:\\repos\\sales data analytics dashboard\\sales data analytics dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|solutionrelative:sales data analytics dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|d:\\repos\\sales data analytics dashboard\\sales data analytics dashboard\\customerpurchaseanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|solutionrelative:sales data analytics dashboard\\customerpurchaseanalytics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|d:\\repos\\sales data analytics dashboard\\sales data analytics dashboard\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|solutionrelative:sales data analytics dashboard\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|d:\\repos\\sales data analytics dashboard\\sales data analytics dashboard\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F472D12A-FCCA-38B3-461C-26270511717A}|Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard.csproj|solutionrelative:sales data analytics dashboard\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerPurchaseAnalytics.cs",
+              "DocumentMoniker": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\CustomerPurchaseAnalytics.cs",
+              "RelativeDocumentMoniker": "Sales Data Analytics Dashboard\\CustomerPurchaseAnalytics.cs",
+              "ToolTip": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\CustomerPurchaseAnalytics.cs",
+              "RelativeToolTip": "Sales Data Analytics Dashboard\\CustomerPurchaseAnalytics.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAHIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T18:51:03.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\SeedData.cs",
+              "RelativeDocumentMoniker": "Sales Data Analytics Dashboard\\SeedData.cs",
+              "ToolTip": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\SeedData.cs",
+              "RelativeToolTip": "Sales Data Analytics Dashboard\\SeedData.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T12:43:35.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\Models.cs",
+              "RelativeDocumentMoniker": "Sales Data Analytics Dashboard\\Models.cs",
+              "ToolTip": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\Models.cs",
+              "RelativeToolTip": "Sales Data Analytics Dashboard\\Models.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:23:00.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\Program.cs",
+              "RelativeDocumentMoniker": "Sales Data Analytics Dashboard\\Program.cs",
+              "ToolTip": "D:\\repos\\Sales Data Analytics Dashboard\\Sales Data Analytics Dashboard\\Program.cs*",
+              "RelativeToolTip": "Sales Data Analytics Dashboard\\Program.cs*",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAFAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:17:11.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
